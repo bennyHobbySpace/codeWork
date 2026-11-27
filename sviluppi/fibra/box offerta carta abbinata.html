@@ -1,0 +1,988 @@
+<style>
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"] {
+    /* Fix: font size chrome / safari */
+    -webkit-text-size-adjust: none;
+    -moz-text-size-adjust: none;
+    -ms-text-size-adjust: none;
+    text-size-adjust: none;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"] a {
+    -webkit-text-decoration: wavy;
+    text-decoration: wavy;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"] b {
+    font-weight: 600;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    overflow: hidden;
+    text-decoration: none;
+    color: #333;
+    background-color: transparent;
+    position: relative;
+    padding: 0;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card.border {
+    padding: 2px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div {
+    z-index: 2;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: start;
+    width: 100%;
+    gap: 16px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    gap: 16px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-logo {
+    width: auto;
+  }
+
+  @media only screen and (max-width: 1023px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-logo img {
+      width: 48px;
+    }
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content {
+    text-align: start;
+    margin-top: 0;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content p {
+    margin: 0;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content .title-box {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content .title-box .promo {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: start;
+    gap: 4px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content .title-box .promo img {
+    width: 14px;
+    height: 14px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content .tag {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+    color: #008051;
+  }
+
+  @media only screen and (max-width: 1023px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content .tag {
+      font-size: 20px;
+      line-height: 28px;
+    }
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content .tag strong,
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content .tag b {
+    font-weight: 700;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content .footnote {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content .footnote span {
+    color: #333;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>.default-box .box-content .footnote span del {
+    font-weight: 600;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    background-color: #f1f5f4;
+    gap: 8px;
+    border-radius: 16px;
+    padding: 16px 24px;
+    -webkit-box-pack: end;
+    -ms-flex-pack: end;
+    justify-content: center;
+  }
+
+  @media only screen and (max-width: 767px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box {
+      padding: 16px;
+    }
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box [data-pln-atom=card-divider] {
+    background-color: #008051;
+    height: 2px;
+    width: unset;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    gap: 24px;
+    margin-bottom: 8px;
+  }
+
+  @media only screen and (max-width: 767px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal {
+      gap: 16px;
+    }
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal [data-pln-atom=card-divider] {
+    background-color: #fff;
+    width: 2px;
+    height: unset;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity {
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .title-box {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 26px;
+    color: #333333;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .title-box strong,
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .title-box b {
+    font-weight: 700;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .price-box {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #008051;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: baseline;
+    -ms-flex-align: baseline;
+    align-items: baseline;
+  }
+
+  @media only screen and (max-width: 1023px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .price-box {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .price-box strong,
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .price-box b {
+    font-weight: 700;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .price-box span {
+    font-size: 16px;
+    line-height: 24px;
+    margin-left: 4px;
+    margin-right: 4px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .old-price {
+    font-size: 16px;
+    line-height: 24px;
+    color: #444444;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .commercializzazione-box {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    margin-top: 8px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .commercializzazione-box>span {
+    font-size: 16px;
+    line-height: 24px;
+    color: #444444;
+    gap: 4px;
+    text-wrap: pretty;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .commercializzazione-box .price {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #008051;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: baseline;
+    -ms-flex-align: baseline;
+    align-items: baseline;
+    gap: 0;
+  }
+
+  @media only screen and (max-width: 1023px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .commercializzazione-box .price {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .commercializzazione-box .price strong,
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .commercializzazione-box .price b {
+    font-weight: 700;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .commercializzazione-box .price span {
+    font-size: 16px;
+    line-height: 24px;
+    gap: 0;
+    margin-left: 4px;
+    margin-right: 4px;
+    color: unset;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .horizontal div.commodity .commercializzazione-box .old-price {
+    font-size: 16px;
+    line-height: 24px;
+    color: #444444;
+    margin-top: 0;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .fibra-box {
+    width: 100%;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .fibra-box .price-box {
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+    color: #008051;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: baseline;
+    -ms-flex-align: baseline;
+    align-items: baseline;
+  }
+
+  @media only screen and (max-width: 1023px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .fibra-box .price-box {
+      font-size: 24px;
+      line-height: 32px;
+    }
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .fibra-box .price-box strong,
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .fibra-box .price-box b {
+    font-weight: 700;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .fibra-box .old-price {
+    font-size: 16px;
+    line-height: 24px;
+    color: #444444;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .fibra-box .old-price del {
+    font-weight: 600;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .fibra-box .commercializzazione-box {
+    font-size: 16px;
+    line-height: 24px;
+    color: #444444;
+    margin-top: 16px;
+    margin-bottom: 8px;
+    text-wrap: pretty;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box {
+    gap: 8px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box>div {
+    width: auto;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-logo img {
+    width: 24px;
+  }
+
+  @media only screen and (max-width: 1023px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-logo img {
+      width: 24px;
+    }
+  }
+
+  @media only screen and (max-width: 767px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-logo img {
+      width: 40px;
+    }
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-note {
+    text-align: start;
+    margin-top: 0;
+    text-wrap: pretty;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-note p {
+    margin: 0;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-note .title-box {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-note .title-box .promo {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-align: start;
+    -ms-flex-align: start;
+    align-items: start;
+    gap: 4px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-note .title-box .promo img {
+    width: 16px;
+    height: 14px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-note .tag {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #008051;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-note .footnote>span {
+    font-size: 16px;
+    line-height: 24px;
+    /* color: map.get(c.$text, "medium-grey"); */
+    color: #008051 !important;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .coloured-box .default-box .box-note .footnote>span del {
+    font-weight: 600;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box {
+    border-radius: 16px;
+    border: 2px solid #eaeaea;
+    padding: 16px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box .default-box {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    gap: 8px;
+    width: auto;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box .default-box>div {
+    width: auto;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box .default-box .title-box {
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    -webkit-box-pack: justify;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box .default-box .title-box p {
+    margin: 0;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box .default-box .title-box .tag {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #333333;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box .default-box .title-box .tag strong,
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box .default-box .title-box .tag b {
+    font-weight: 700;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box .default-box .title-box .promo {
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    color: #333333;
+    background-color: #f1f5f4;
+    border-radius: 24px;
+    padding: 8px 16px;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box .default-box .footnote {
+    font-size: 16px;
+    line-height: 24px;
+    color: #333333;
+    margin-top: 8px;
+  }
+
+  @media only screen and (max-width: 1023px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info .promo-box .default-box .box-content {
+      width: 100%;
+    }
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info div {
+    width: 100%;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>div:first-child>* {
+    margin-bottom: 0;
+    text-align: right;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>div:first-child>.h2 {
+    color: #008051;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>div:first-child>.footnote {
+    color: #333;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.card>div>.price-info>div:first-child>.footnote a {
+    color: #333;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.bottom-note {
+    display: none;
+    margin: 16px 4px 0;
+    color: #333;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.bottom-note a {
+    color: #333;
+  }
+
+  [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.bottom-note.both {
+    display: block;
+  }
+
+  @media only screen and (min-width: 1024px) {
+    [data-pln-organism=item-card-abbinata][data-pln-version="1.0"]>.bottom-note.desktop {
+      display: block;
+    }
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"] {
+    background-color: #fff;
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"] p {
+    padding: 0;
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: vertical;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: column;
+    flex-direction: column;
+    gap: 40px;
+    row-gap: 40px;
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper>div:first-child>.h2 {
+    margin-bottom: 4px;
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .card-container {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    -ms-flex-direction: row;
+    flex-direction: row;
+    width: 100%;
+    gap: 40px;
+  }
+
+  @media only screen and (max-width: 1023px) {
+    [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .card-container {
+      -webkit-box-orient: vertical;
+      -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .card-container>* {
+      width: 100% !important;
+    }
+
+    [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .card-container [data-pln-atom=card-divider] {
+      background-color: #eaeaea;
+      height: 2px;
+    }
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .card-container .big-card {
+    height: 100%;
+    width: 50%;
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .card-container [data-pln-atom=card-divider] {
+    background-color: #eaeaea;
+    width: 2px;
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper>.single-bottom-note {
+    display: none;
+    grid-column: 5/13;
+    padding: 0 4px;
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper>.single-bottom-note a {
+    color: #333;
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper>.single-bottom-note a:has(sup) {
+    text-decoration: none;
+  }
+
+  [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper>.single-bottom-note.both {
+    display: block;
+  }
+
+  @media only screen and (min-width: 1024px) {
+    [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper>div:first-child.desktop-text-centered {
+      text-align: center;
+    }
+
+    [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper>.single-bottom-note.desktop {
+      display: block;
+    }
+  }
+
+  /* stile per promo-box-large */
+
+   [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large {
+    padding:16px;
+    border: 2px solid #eaeaea;
+    border-radius:16px;
+    overflow:hidden;
+   }
+   [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large .default-box-large{
+    display:flex;
+    gap:16px;
+   }
+   [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large .default-box-large .box-logo img{
+    height:100%;
+   }
+   [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large .default-box-large .box-content {
+    width:100%;
+   }
+   [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large .default-box-large .box-content .title-box{
+    display:flex;
+    justify-content:space-between;
+   }
+   [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large .default-box-large .box-content .title-box span{
+    background-color:#f1f5f4;
+    border-radius:24px;
+    padding: 6px 16px;
+    font-weight:bold;
+   }
+
+    @media only screen and (max-width: 767px) {
+      [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large {
+        padding:0px;
+      }
+
+      [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large .default-box-large .box-content {
+        padding: 0 16px 16px 16px;
+      }
+
+      [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large .default-box-large .box-logo{
+        background-color:#000;
+        padding-top:16px;
+      }
+
+      [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large .default-box-large .box-logo img{
+        position:relative;
+        left: calc(50% - 45px);
+      }
+
+       [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large .default-box-large{
+        display:flex;
+        gap:16px;
+        flex-flow:column;
+      }
+
+       [data-pln-component=card-abbinata][data-pln-version="1.0"]>.wrapper .promo-box-large .default-box-large .box-content .title-box span{
+        display:none;
+      }
+
+      /*fine stile per promo-box-large */
+    }
+</style>
+<div data-pln-component="card-abbinata" data-pln-version="1.0" data-pln-template="item-2" id="" class=""
+  hasdivider="true">
+  <div class="wrapper">
+    <div class="desktop-text-centered">
+      <h2 class="h2">Scopri i dettagli dell'offerta</h2>
+      <!-- AEM: rich text (only color), custom tag (h3, h4) -->
+    </div>
+    <div class="card-container">
+      <div class="big-card" data-pln-mh="card-abbinata">
+        <div data-pln-organism="item-card-abbinata" data-pln-version="1.0" data-pln-mh="-card-abbinata">
+          <div class="card">
+            <div>
+              <div class="price-info">
+                <div class="default-box" data-pln-mh="title-abbinata-card">
+                  <div class="box-logo"><img src="/content/dam/plenitude-it/immagini/fibra/new-fibra/Luce_gas_pongo.png"
+                      aria-hidden="true">
+                  </div>
+                  <div class="box-content">
+                    <div class="title-box">
+                      <p class="tag">Energia</p>
+                    </div>
+                    <p class="footnote">Con Fixa Time Fibra hai un'offerta luce e/o gas ad un prezzo bloccato per 2
+                      anni<sup>2</sup>.
+                    </p>
+                  </div>
+                </div>
+                <div>
+                  <ul data-pln-molecule="bullet-list" data-pln-version="1.0" class=""
+                    data-pln-mh="abbinata-bullet-list">
+                    <li>
+                      <p> <b>Risparmio fino a 144,00€ in 2 anni</b> sui <b>costi di
+                          commercializzazione e vendita</b> di luce e/o gas<button data-pln-atom="note-button"
+                          data-pln-version="1.0" class="vertical-align-middle" aria-haspopup="dialog"
+                          data-note-modal-id="nota-prezzo-energia" aria-label="Maggiori informazioni"></button>
+                      </p>
+                    </li>
+                    <li>
+                      <p> <b>L'offerta</b> che si adatta alle tue esigenze
+                        <!-- <button data-pln-atom="note-button"
+                          class="vertical-align-middle" data-pln-version="1.0" data-pln-template=""
+                          data-note-modal-id="nota-sconto-energia" aria-label="Maggiori informazioni"
+                          aria-haspopup="dialog"></button> -->
+                      </p>
+                    </li>
+                    <li>
+                      <p> <b>Sottoscrizione completamente online,</b> chiara e semplice
+                      </p>
+                    </li>
+                  </ul>
+                </div>
+                <div class="coloured-box" data-pln-mh="abbinata-coloured-box">
+                  <div class="horizontal">
+                    <div class="commodity">
+                      <div class="title-box">LUCE 24h<button data-pln-atom="note-button" data-pln-version="1.0"
+                          id="nota_fotovoltaico" class="vertical-align-middle" aria-haspopup="dialog"
+                          data-note-modal-id="nota-corrispettivi-24" aria-label="Maggiori informazioni"> <svg
+                            xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path
+                              d="M8 0C12.4183 0 16 3.58172 16 8C16 12.4183 12.4183 16 8 16C3.58172 16 0 12.4183 0 8C0 3.58172 3.58172 0 8 0ZM8 0.639648C3.93518 0.639648 0.639648 3.93518 0.639648 8C0.639654 12.0648 3.93519 15.3604 8 15.3604C12.0647 15.3603 15.3594 12.0648 15.3594 8C15.3594 3.93524 12.0647 0.639733 8 0.639648ZM8 6.96973C8.5096 6.96993 8.92264 7.37518 8.92285 7.87988V11.5195C8.9228 12.0227 8.50859 12.4305 8 12.4307C7.49032 12.4306 7.0772 12.0247 7.07715 11.5195V7.87988C7.07736 7.37706 7.49134 6.96974 8 6.96973ZM8 3.69238C8.61145 3.69259 9.1084 4.18324 9.1084 4.78516C9.10809 5.38791 8.61016 5.87674 8 5.87695C7.38868 5.87681 6.89289 5.38685 6.89258 4.78516C6.89258 4.18211 7.3896 3.69253 8 3.69238Z"
+                              fill="#333333"></path>
+                          </svg> </button></div>
+                      <div class="price-box">0,1639 <span> €/kWh</span> <!-- <img
+                          src="/content/dam/plenitude-it/immagini/fibra/new-fibra/discount-30.svg" alt="Logo"> -->
+                      </div>
+                      <!-- <div class="old-price">Invece di <del><b>0,2079 €/kWh</b></del></div> -->
+                      <div class="commercializzazione-box"><span><b>Commercializzazione e vendita</b></span>
+                        <span class="price">108 <span>€/anno</span></span><!-- <span class="old-price">Invece di
+                          <del><b>144 €/kWh</b></del></span> -->
+                      </div>
+                    </div>
+                    <div data-pln-atom="card-divider" data-pln-version="1.0" data-pln-template="vertical-line" class="">
+
+                    </div>
+                    <div class="commodity">
+                      <div class="title-box">GAS</div>
+                      <div class="price-box">0,7900 <span>€/Smc</span> <!-- <img
+                          src="/content/dam/plenitude-it/immagini/fibra/new-fibra/discount-30.svg" alt="Logo"> -->
+                      </div>
+                      <!-- <div class="old-price">Invece di <del><b>0,8700 €/Smc</b></del></div> -->
+                      <div class="commercializzazione-box"><span>
+                          <b>Commercializzazione e vendita</b></span>
+                        <span class="price">108 <span>€/anno</span></span><!-- <span
+                          class="old-price">Invece di
+                          <del><b>144 €/anno</b></del></span> -->
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- <div class="promo-box">
+                  <div class="default-box">
+                    <div class="box-logo"><img src="/content/dam/plenitude-it/immagini/fibra/new-fibra/promo-30.svg"
+                        aria-hidden="true"></div>
+                    <div class="box-content">
+                      <div class="title-box">
+                        <p class="tag">-30% sui corrispettivi luce e gas<button data-pln-atom="note-button" class="vertical-align-middle" data-pln-version="1.0" data-pln-template="" data-note-modal-id="nota-sconto-energia" aria-label="Maggiori informazioni" aria-haspopup="dialog"></button></p>
+                       
+                      </div>
+                      <p class="footnote">Con l'offerta Fixa Time Fibra hai anche il 30% di sconto sui
+                        corrispettivi luce e/o gas rispetto al listino Fixa Time 24.</p>
+                    </div>
+                  </div>
+                </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-pln-atom="card-divider" data-pln-version="1.0" data-pln-template="vertical-line" class="">
+      </div>
+      <div class="big-card" data-pln-mh="card-abbinata">
+        <div data-pln-organism="item-card-abbinata" data-pln-version="1.0" data-pln-mh="-card-abbinata">
+          <div class="card">
+            <div>
+              <div class="price-info">
+                <div class="default-box" data-pln-mh="title-abbinata-card">
+                  <div class="box-logo"><img src="/content/dam/plenitude-it/immagini/fibra/new-fibra/fibra-pongo.png"
+                      aria-hidden="true">
+                  </div>
+                  <div class="box-content">
+                    <div class="title-box">
+                      <p class="tag">Fibra</p>
+                    </div>
+                    <p class="footnote">Con Plenitude Fibra hai tutto quello che ti serve per
+                      navigare super veloce e senza limiti.</p>
+                  </div>
+                </div>
+                <div>
+                  <ul data-pln-molecule="bullet-list" data-pln-version="1.0" class=""
+                    data-pln-mh="abbinata-bullet-list">
+                    <li>
+                      <p><b>Risparmio fino a 192,00€ in 2 anni</b> sul canone
+                        <b>dell'abbonamento Fibra</b><button data-pln-atom="note-button" class="vertical-align-middle"
+                          data-pln-version="1.0" data-pln-template="" data-note-modal-id="nota-sconto-fibra-ksp"
+                          aria-label="Maggiori informazioni" aria-haspopup="dialog"></button>
+                      </p>
+                    </li>
+                    <li>
+                      <p> <b>Fibra ultraveloce</b><img class="vertical-align-sub" alt=""
+                          src="/content/dam/plenitude-it/immagini/fibra/icone/Icona_Fibra_24x24.svg" aria-hidden="true"
+                          data-assetref="Icona_Fibra_24x24-1784032158268"><b>.</b> Velocità fino a
+                        2.5Gb/s in
+                        download e 1Gb/s in upload
+                      </p>
+                    </li>
+                    <li>
+                      <p> <b>Modem Wi-Fi 7</b> incluso e <b>nessun vincolo</b>
+                        contrattuale<sup>3</sup>
+                      </p>
+                    </li>
+                  </ul>
+                </div>
+                <div class="coloured-box" data-pln-mh="abbinata-coloured-box">
+                  <div class="fibra-box">
+                    <div class="price-box">a 17,90€/mese</div>
+                    <div class="old-price">Invece di <del>25,90€ /mese</del> per 24 mesi</div>
+                    <div class="commercializzazione-box">
+                      <p><b>Contributo di attivazione una tantum di 39,00€.</b><br><b>L'offerta non
+                          include il servizio voce:</b> in caso di migrazione della linea esistente, il numero
+                        telefonico fisso non potrà essere mantenuto<sup>4</sup>.</p>
+                    </div>
+                  </div>
+                </div>
+                <!-- <div class="promo-box">
+                  <div class="default-box">
+                    <div class="box-logo"><img src="/content/dam/plenitude-it/immagini/fibra/new-fibra/promo-disney.svg"
+                        aria-hidden="true">
+                    </div>
+                    <div class="box-content">
+                      <div class="title-box">
+                        <p class="tag">Promo Disney+</p>
+                       
+                      </div>
+                      <p class="footnote">Attiva l'offerta entro il 02/11 e ricevi in regalo
+                        6 mesi di abbonamento Disney+ Standard<button data-pln-atom="note-button" class="vertical-align-middle" data-pln-version="1.0" data-pln-template="" data-note-modal-id="nota-promo-fibra" aria-label="Maggiori informazioni" aria-haspopup="dialog"></button> con Pubblicità.
+                      </p>
+                    </div>
+                  </div>
+                </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="promo-box-large">
+                  <div class="default-box-large">
+                    <div class="box-logo"><img src="/content/dam/plenitude-it/immagini/fibra/new-fibra/daznIcon.png"
+                        aria-hidden="true"></div>
+                    <div class="box-content">
+                      <div class="title-box">
+                        <p class="tag"> <strong>3 mesi di Dazn MyClubPass</strong> <button data-pln-atom="note-button" class="vertical-align-middle" data-pln-version="1.0" data-pln-template="" data-note-modal-id="nota-sconto-energia" aria-label="Maggiori informazioni" aria-haspopup="dialog"></button></p>
+                        <span>INCLUSO</span>
+                      </div>
+                      <p class="footnote">Passa a Plenitude Fibra entro l'11/01 e ricevi 3 mesi di DAZN MyClubPass in omaggio, per vivere tutte le emozioni della tua squadra del cuore.</p>
+                    </div>
+                  </div>
+                </div>
+    <p class="single-bottom-note footnote both">
+      <sup>2</sup>Il prezzo finale della bolletta, gravato da imposte, può variare in base al consumo.
+      <br>
+      <sup>3</sup>In caso di recesso dall'offerta non sono previste penali e, solo in caso di recesso prima dei 24
+      mesi, sarà applicato un costo di disattivazione pari a €16,90 IVA inclusa, o, in caso di applicazione dello
+      sconto per clienti luce e/o gas, pari a 16,90€ IVA inclusa. Per ulteriori informazioni, vai a “<a href="#faq">Info
+        e dettagli</a>”.
+      <sup>4</sup>L'offerta non include il servizio voce. Qualora la migrazione della linea sia tecnicamente
+      possibile, il contatto con il precedente operatore cesserà automaticamente, con conseguente perdita
+      dell'eventuale numero telefonico fisso. Qualora la migrazione della linea non risulti tecnicamente possibile,
+      Plenitude effettuerà l'attivazione di una nuova linea Internet, e il cliente, qualora voglia recedere dal
+      contratto con il precedente operatore, dovrà comunicarlo a quest'ultimo autonomamente, con conseguente perdita
+      dell'eventuale numero telefonico fisso. Per maggiori informazioni vai a “<a href="#faq">Info e dettagli</a>”.
+    </p>
+  </div>
+</div>
+<script type="module">
+  (function ($) {
+    $(function () {
+      $.widget('sf.cardAbbinata', {
+        _create() {
+          const removeDataMHAttributeOnMobile = () => {
+            if ($(window).width() <= 1024) {
+              var elements = $(this.element).find('[data-pln-mh]');
+              elements.removeAttr('style');
+              elements.removeAttr('data-pln-mh');
+            }
+          }
+          setTimeout(function () {
+            removeDataMHAttributeOnMobile();
+          }, 2000);
+        },
+
+      });
+      $('[data-pln-component="card-abbinata"][data-pln-version="1.0"]').not('[data-pln-active="true"]').attr('data-pln-active', 'true').cardAbbinata();
+    });
+  })(jQuery);
+</script>
